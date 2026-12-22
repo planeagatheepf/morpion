@@ -16,6 +16,7 @@ Le but du TP est d'utiliser Git et GitHub pour sauvegarder un projet et suivre s
 - Refus d'un coup impossible (case déjà prise ou en dehors de la grille) : le joueur rejoue.
 - Détection de la victoire (3 symboles alignés sur une ligne, une colonne ou une diagonale).
 - Détection du match nul quand la grille est pleine.
+- Possibilité de rejouer une nouvelle partie à la fin.
 
 ## Technologies utilisées
 - Java 17
