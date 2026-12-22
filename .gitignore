@@ -1,0 +1,5 @@
+# Fichiers generes par Maven et NetBeans
+target/
+nbproject/private/
+nbactions.xml
+*.class
